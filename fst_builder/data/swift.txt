@@ -86,6 +86,7 @@ pkg:swift/github.com/1amageek/CodeEditSourceEditor
 pkg:swift/github.com/1amageek/CodeEditSymbols
 pkg:swift/github.com/1amageek/CodeEditTextView
 pkg:swift/github.com/1amageek/CoreBluetoothEmulator
+pkg:swift/github.com/1amageek/JavaScriptKit
 pkg:swift/github.com/1amageek/OllamaKit
 pkg:swift/github.com/1amageek/OpenCoreAnimation
 pkg:swift/github.com/1amageek/OpenCoreGraphics
@@ -501,6 +502,7 @@ pkg:swift/github.com/AustinSoftCom/AS_SwiftLogHandler
 pkg:swift/github.com/AustinSoftCom/CNPinning-Apple
 pkg:swift/github.com/Australware/swift-mermaid
 pkg:swift/github.com/Automattic/Gravatar-SDK-iOS
+pkg:swift/github.com/Autotouch-AI/autotouch-swift
 pkg:swift/github.com/AvdLee/Diagnostics
 pkg:swift/github.com/AvdLee/Poes
 pkg:swift/github.com/AvdLee/Roadmap
@@ -1033,6 +1035,7 @@ pkg:swift/github.com/DevYeom/OneWay
 pkg:swift/github.com/DevonMartin/EasyGeometryProxy
 pkg:swift/github.com/DiUS/pact-consumer-swift
 pkg:swift/github.com/Dicky019/ScreenUtil
+pkg:swift/github.com/Digia-Technology-Private-Limited/de-ios-media-cache
 pkg:swift/github.com/Digia-Technology-Private-Limited/de_ios_clevertap
 pkg:swift/github.com/Digia-Technology-Private-Limited/de_ios_core
 pkg:swift/github.com/Digia-Technology-Private-Limited/de_ios_moengage
@@ -2058,6 +2061,7 @@ pkg:swift/github.com/MaxDesiatov/typology
 pkg:swift/github.com/MaxHaertwig/ANTLR4-Swift
 pkg:swift/github.com/MaxHaertwig/SwiftyBibtex
 pkg:swift/github.com/MaxHaertwig/SwiftyHolidays
+pkg:swift/github.com/MaxMB15/Quietmark
 pkg:swift/github.com/MaxRS07/Cohere
 pkg:swift/github.com/Maxim-Lanskoy/SRM
 pkg:swift/github.com/Maxim-Lanskoy/ShellOut
@@ -2458,6 +2462,8 @@ pkg:swift/github.com/PatientOrderSets/thinkresearch_messenger_ios_swift_sdk
 pkg:swift/github.com/Pattio/SimpleHTTP
 pkg:swift/github.com/PaulGoldschmidt/shardb2
 pkg:swift/github.com/PaulRWillis/swift-money
+pkg:swift/github.com/PayDock/ios-core-networking
+pkg:swift/github.com/PayDock/ios-mobile-sdk
 pkg:swift/github.com/PayHereLK/payhere-mobilesdk-ios
 pkg:swift/github.com/Paymos-labs/swift-sdk
 pkg:swift/github.com/Peek-Travel/swift-currency
@@ -3345,6 +3351,7 @@ pkg:swift/github.com/Treata11/SwiftMXL
 pkg:swift/github.com/Treata11/iShader
 pkg:swift/github.com/Trickfest/ArasanEmbedded
 pkg:swift/github.com/Trickfest/MaiaEmbedded
+pkg:swift/github.com/Trickfest/OtterEmbedded
 pkg:swift/github.com/Trickfest/StockfishEmbedded
 pkg:swift/github.com/Trickfest/SwiftChessTools
 pkg:swift/github.com/Tunous/DebouncedOnChange
@@ -3602,6 +3609,7 @@ pkg:swift/github.com/William-Weng/WWSwiftUI_Charts
 pkg:swift/github.com/William-Weng/WWSwiftUI_List
 pkg:swift/github.com/William-Weng/WWSwiftUI_MultiDatePicker
 pkg:swift/github.com/William-Weng/WWSystemStatus
+pkg:swift/github.com/William-Weng/WWSystemVolumeView
 pkg:swift/github.com/William-Weng/WWTableViewParallaxCell
 pkg:swift/github.com/William-Weng/WWTcpConnection
 pkg:swift/github.com/William-Weng/WWTextDropView
@@ -3847,6 +3855,7 @@ pkg:swift/github.com/aestesis/aether
 pkg:swift/github.com/aestesis/libtess
 pkg:swift/github.com/aestesis/vulkan
 pkg:swift/github.com/aestesis/xcb
+pkg:swift/github.com/afterpay/sdk-ios
 pkg:swift/github.com/agarrharr/swift-async-bluetooth-dependency
 pkg:swift/github.com/agent44-ai/agent44-ios
 pkg:swift/github.com/agentruntimecontrolprotocol/swift-sdk
@@ -4304,6 +4313,7 @@ pkg:swift/github.com/aptabase/aptabase-swift
 pkg:swift/github.com/aptove/swift-sdk
 pkg:swift/github.com/arasan01/swift-dependencies-extras
 pkg:swift/github.com/arbyruns/AnimatedSwipeCard
+pkg:swift/github.com/archmageio/swift-terasering
 pkg:swift/github.com/argentlabs/web3.swift
 pkg:swift/github.com/argmaxinc/argmax-oss-swift
 pkg:swift/github.com/argmaxinc/whisperkit
@@ -5568,6 +5578,7 @@ pkg:swift/github.com/davecom/SwiftCSP
 pkg:swift/github.com/davecom/SwiftGraph
 pkg:swift/github.com/davecom/SwiftPriorityQueue
 pkg:swift/github.com/davedelong/DDMathParser
+pkg:swift/github.com/davedelong/SQLiteSyntax
 pkg:swift/github.com/davedelong/SwiftStorage
 pkg:swift/github.com/davedelong/extendedswift
 pkg:swift/github.com/davedelong/time
@@ -6616,6 +6627,8 @@ pkg:swift/github.com/getargv/getargv.swift
 pkg:swift/github.com/getditto/DittoSwiftPackage
 pkg:swift/github.com/getfedo/fedo-ios
 pkg:swift/github.com/getfeedi/feedi-ios-sdk
+pkg:swift/github.com/getradius/SLAY
+pkg:swift/github.com/getradius/SwiftLuau
 pkg:swift/github.com/getsentry/KSCrash
 pkg:swift/github.com/getsentry/Reaper-iOS
 pkg:swift/github.com/getsentry/SnapshotPreviews
@@ -7400,6 +7413,7 @@ pkg:swift/github.com/iamjono/codablerequest
 pkg:swift/github.com/iamjono/jsonconfig
 pkg:swift/github.com/iamjono/twilioswift
 pkg:swift/github.com/iamjpsharma/JPNetworking
+pkg:swift/github.com/iamramtin/notched
 pkg:swift/github.com/ian-mcdowell/ibuild
 pkg:swift/github.com/ianacl/manifestation
 pkg:swift/github.com/iankoex/AudioVisualService
@@ -7731,6 +7745,7 @@ pkg:swift/github.com/jazzychad/AnimationSequencing
 pkg:swift/github.com/jazzychad/JCState
 pkg:swift/github.com/jb55/secp256k1.swift
 pkg:swift/github.com/jbadger3/Terminus
+pkg:swift/github.com/jberkel/SQLite.swift
 pkg:swift/github.com/jcfalkenberg/stitch
 pkg:swift/github.com/jcmosc/Compute
 pkg:swift/github.com/jcmosc/property-storage
@@ -8396,6 +8411,7 @@ pkg:swift/github.com/lcandy2/SymbolKit
 pkg:swift/github.com/ldomaradzki/xcsift
 pkg:swift/github.com/ldstreet/playdocs
 pkg:swift/github.com/leacode/Earth
+pkg:swift/github.com/lead788/apick-swift
 pkg:swift/github.com/leanplum/leanplum-ios-sdk
 pkg:swift/github.com/leatherback01/AaaS_iOS_SDK
 pkg:swift/github.com/leavez/Mappable
@@ -8575,6 +8591,7 @@ pkg:swift/github.com/lucaszischka/BottomSheet
 pkg:swift/github.com/lucianomarisi/JSONUtilities
 pkg:swift/github.com/lucianopalmeida/variable-injector
 pkg:swift/github.com/luciqai/luciq-ios-sdk
+pkg:swift/github.com/luckyhong/HybridWebViewKit
 pkg:swift/github.com/lugalu/KuwaharaFilter
 pkg:swift/github.com/lugalu/SwiftDithering
 pkg:swift/github.com/luizmb/FP
@@ -8884,6 +8901,7 @@ pkg:swift/github.com/marmelroy/PhoneNumberKit
 pkg:swift/github.com/marmelroy/Zip
 pkg:swift/github.com/martin-lalev/FlooidLayout
 pkg:swift/github.com/martindahlswe/SwiftJiraKit
+pkg:swift/github.com/martonpaulo/MacDatePicker
 pkg:swift/github.com/marty-suzuki/DuctTape
 pkg:swift/github.com/marty-suzuki/Prex
 pkg:swift/github.com/marty-suzuki/Ricemill
@@ -9403,7 +9421,10 @@ pkg:swift/github.com/moreSwift/swift-winui
 pkg:swift/github.com/morishin/RFC3339DateFormatter
 pkg:swift/github.com/moritzsternemann/SwipyCell
 pkg:swift/github.com/moritzsternemann/nio-h2
+pkg:swift/github.com/mortenbekditlevsen/abseil-cpp-SwiftPM
+pkg:swift/github.com/mortenbekditlevsen/boringSSL-SwiftPM
 pkg:swift/github.com/mortenbekditlevsen/firebase-swift
+pkg:swift/github.com/mortenbekditlevsen/grpc-ios
 pkg:swift/github.com/moshegottlieb/SwiftSQLite
 pkg:swift/github.com/moslienko/AVPlayerWrapper
 pkg:swift/github.com/moslienko/AVRecorderWrapper
@@ -9734,6 +9755,7 @@ pkg:swift/github.com/nikola-mladenovic/AwsSwiftLambdaSdk
 pkg:swift/github.com/nikola-mladenovic/AwsSwiftSign
 pkg:swift/github.com/nikolay-dementiev/DMAction
 pkg:swift/github.com/nikolay-dementiev/DMCore
+pkg:swift/github.com/nikolay-kapustin/SwagGen
 pkg:swift/github.com/nikolay-kapustin/SwiftEmbeddJSON
 pkg:swift/github.com/nikolay-kapustin/SwiftEmbeddSerialization
 pkg:swift/github.com/nikstar/CLInterface
@@ -9969,6 +9991,7 @@ pkg:swift/github.com/oozoofrog/OozooMarkdown
 pkg:swift/github.com/oozoofrog/OozooReader
 pkg:swift/github.com/oozoofrog/SwiftDemangle
 pkg:swift/github.com/oozoofrog/Swiftail
+pkg:swift/github.com/oozoofrog/Swiftal
 pkg:swift/github.com/open-feature/swift-sdk
 pkg:swift/github.com/open-meteo/om-file-format
 pkg:swift/github.com/open-meteo/open-meteo
@@ -10428,6 +10451,7 @@ pkg:swift/github.com/ponyboy47/cinotify
 pkg:swift/github.com/ponyboy47/inotify
 pkg:swift/github.com/popescun/Actuator-Swift
 pkg:swift/github.com/portone-io/ios-sdk
+pkg:swift/github.com/portpowered/portos-swift
 pkg:swift/github.com/postmates/PMJSON
 pkg:swift/github.com/poulpix/PXGoogleDirections
 pkg:swift/github.com/povio/Lingua
@@ -12497,6 +12521,7 @@ pkg:swift/github.com/tixster/swift-app-attest
 pkg:swift/github.com/tixster/swift-draft
 pkg:swift/github.com/tixster/swift-ebook
 pkg:swift/github.com/tixster/swift-event-bus
+pkg:swift/github.com/tixster/swift-libxml2
 pkg:swift/github.com/tjboneman/NSPredicate-MongoDB-Adaptor
 pkg:swift/github.com/tkareine/MiniFuture
 pkg:swift/github.com/tkausch/AdversarialKit
@@ -12543,6 +12568,7 @@ pkg:swift/github.com/tomhoag/HeatMap
 pkg:swift/github.com/tomhoag/MichiganCities
 pkg:swift/github.com/tomlokhorst/Promissum
 pkg:swift/github.com/tomlokhorst/XcodeEdit
+pkg:swift/github.com/tommyming/SlidePager
 pkg:swift/github.com/tommysima163/CoreProtocolLibrary
 pkg:swift/github.com/tomquist/CoreJSON
 pkg:swift/github.com/tomquist/reversejson
@@ -12617,6 +12643,9 @@ pkg:swift/github.com/trymirai/swift-sensors
 pkg:swift/github.com/trysundown/KelvinColor
 pkg:swift/github.com/tsolomko/BitByteData
 pkg:swift/github.com/tsolomko/SWCompression
+pkg:swift/github.com/tsun7170/SwiftAP242PDMkit
+pkg:swift/github.com/tsun7170/SwiftSDAIap242ed4
+pkg:swift/github.com/tsun7170/SwiftSDAIcore
 pkg:swift/github.com/tsvvladimir/brainflow-swift
 pkg:swift/github.com/tu-konnichiwa/FlowStack
 pkg:swift/github.com/tuanha95-mobile/monitor-ios
