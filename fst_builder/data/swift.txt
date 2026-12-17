@@ -1487,6 +1487,7 @@ pkg:swift/github.com/IBM/ios-keychain
 pkg:swift/github.com/IBM/ios-scanner
 pkg:swift/github.com/IBM/swift-cloudant
 pkg:swift/github.com/IBM/swift-sdk-core
+pkg:swift/github.com/ICMLabs/MusicNotationUI
 pkg:swift/github.com/IPGeolocation/ip-geolocation-api-swift-sdk
 pkg:swift/github.com/ITzTravelInTime/SwiftCPUDetect
 pkg:swift/github.com/ITzTravelInTime/SwiftPackagesBase
@@ -1920,6 +1921,7 @@ pkg:swift/github.com/Livsy90/ApricotNavigation
 pkg:swift/github.com/Livsy90/IntelligenceGlow
 pkg:swift/github.com/Livsy90/MulberryDataSource
 pkg:swift/github.com/Livsy90/SkavokNetworking
+pkg:swift/github.com/LngDry/OrynMarkdown
 pkg:swift/github.com/Local-Connectivity-Lab/lcl-ping
 pkg:swift/github.com/Local-Connectivity-Lab/lcl-speedtest
 pkg:swift/github.com/Local-Connectivity-Lab/lcl-websocket
@@ -2504,6 +2506,7 @@ pkg:swift/github.com/PicoMLX/PicoVector
 pkg:swift/github.com/PierreJanineh-com/ClukUI
 pkg:swift/github.com/PierreJanineh-com/InfinityScrollKit
 pkg:swift/github.com/PierreJanineh-com/ProgressUI
+pkg:swift/github.com/PieterNatanael/AIConsentGate
 pkg:swift/github.com/PimCoumans/AnimationPlanner
 pkg:swift/github.com/PimCoumans/ConstraintBuilder
 pkg:swift/github.com/PimCoumans/DidUpdate
@@ -3561,6 +3564,7 @@ pkg:swift/github.com/William-Weng/WWOneTimePasswordView
 pkg:swift/github.com/William-Weng/WWOrderedSet
 pkg:swift/github.com/William-Weng/WWPatternLockView
 pkg:swift/github.com/William-Weng/WWPerpetualCalendar
+pkg:swift/github.com/William-Weng/WWPlistStore
 pkg:swift/github.com/William-Weng/WWPrint
 pkg:swift/github.com/William-Weng/WWPrivateView
 pkg:swift/github.com/William-Weng/WWProgressMaskView
@@ -5126,6 +5130,7 @@ pkg:swift/github.com/ciaranrobrien/SwiftUIFrameReader
 pkg:swift/github.com/ciaranrobrien/SwiftUIIndexedList
 pkg:swift/github.com/ciaranrobrien/SwiftUILazyContainer
 pkg:swift/github.com/ciaranrobrien/SwiftUIScrollOffset
+pkg:swift/github.com/cinpeCan/Deponder
 pkg:swift/github.com/cirruslabs/opentelemetry-swift
 pkg:swift/github.com/cirruslabs/tart
 pkg:swift/github.com/ciscoriordan/svg-flags
@@ -5423,6 +5428,7 @@ pkg:swift/github.com/danielepantaleone/DPVersion
 pkg:swift/github.com/danielepantaleone/NTP.swift
 pkg:swift/github.com/danielepantaleone/PersistedProperty
 pkg:swift/github.com/danielepantaleone/Resyncer
+pkg:swift/github.com/danielhergil/purrchase-ios
 pkg:swift/github.com/danielinoa/DIFlowLayout
 pkg:swift/github.com/danielinoa/DIFlowLayoutEngine
 pkg:swift/github.com/danieljustus/symaira-corekit
@@ -5607,6 +5613,8 @@ pkg:swift/github.com/davidwkeith/FractionFormatter
 pkg:swift/github.com/dayaki/Glimpse
 pkg:swift/github.com/db-in/LocalServer
 pkg:swift/github.com/db-in/fusion
+pkg:swift/github.com/dblock/ARTiledImageView
+pkg:swift/github.com/dblock/swift-package-release
 pkg:swift/github.com/dbsystel/DBNetworkStack
 pkg:swift/github.com/dchakarov/TrainInformationService
 pkg:swift/github.com/dclelland/Plinth
@@ -5652,6 +5660,7 @@ pkg:swift/github.com/designedbyclowns/ImageMetadata
 pkg:swift/github.com/designedbyclowns/TimeTravel
 pkg:swift/github.com/designedbyclowns/UTMConversion
 pkg:swift/github.com/detectedstealth/NodeGraph
+pkg:swift/github.com/detoxify-sh/detoxify-clients
 pkg:swift/github.com/detroit-labs/Orchard
 pkg:swift/github.com/detroit-labs/SheetPresentation
 pkg:swift/github.com/dev-hamin-kim/HangulKit
@@ -6095,6 +6104,9 @@ pkg:swift/github.com/emma-k-alexandra/WMATA.swift
 pkg:swift/github.com/emmanuel-defreitas/ContextFabricKit
 pkg:swift/github.com/emmanuel-defreitas/GHKit
 pkg:swift/github.com/emmanuel-defreitas/MetaBookSDK
+pkg:swift/github.com/emmanuel-defreitas/TabBarKit
+pkg:swift/github.com/emmanuel-defreitas/WorkspaceKit
+pkg:swift/github.com/emmanuel-defreitas/specular
 pkg:swift/github.com/emorydunn/StreamDeckPlugin
 pkg:swift/github.com/emorydunn/SwiftGraphics
 pkg:swift/github.com/emorydunn/launchagent
@@ -6627,6 +6639,7 @@ pkg:swift/github.com/getargv/getargv.swift
 pkg:swift/github.com/getditto/DittoSwiftPackage
 pkg:swift/github.com/getfedo/fedo-ios
 pkg:swift/github.com/getfeedi/feedi-ios-sdk
+pkg:swift/github.com/getinstall-co/install-ios
 pkg:swift/github.com/getradius/SLAY
 pkg:swift/github.com/getradius/SwiftLuau
 pkg:swift/github.com/getsentry/KSCrash
@@ -8642,6 +8655,21 @@ pkg:swift/github.com/lycheeo/waypoint-kit
 pkg:swift/github.com/lyft/hammer
 pkg:swift/github.com/lyft/mapper
 pkg:swift/github.com/lynixliu/SwiftAvroCore
+pkg:swift/github.com/lynns-lab/ABIBridge
+pkg:swift/github.com/lynns-lab/CodexReviewKit
+pkg:swift/github.com/lynns-lab/FloatingAccessoryKit
+pkg:swift/github.com/lynns-lab/NavigationStackController
+pkg:swift/github.com/lynns-lab/NeoSimulator
+pkg:swift/github.com/lynns-lab/ObservationBridge
+pkg:swift/github.com/lynns-lab/PrivateHeaderKit
+pkg:swift/github.com/lynns-lab/ScrollableTabBar
+pkg:swift/github.com/lynns-lab/SyntaxEditorUI
+pkg:swift/github.com/lynns-lab/TabBarMenu
+pkg:swift/github.com/lynns-lab/TouchVisualization
+pkg:swift/github.com/lynns-lab/UIHostingMenu
+pkg:swift/github.com/lynns-lab/WebInspectorKit
+pkg:swift/github.com/lynns-lab/WebKitTestWorkarounds
+pkg:swift/github.com/lynns-lab/XcodeMCPKit
 pkg:swift/github.com/lynnswap/ABIBridge
 pkg:swift/github.com/lynnswap/CodexKit
 pkg:swift/github.com/lynnswap/CodexReviewKit
@@ -9075,6 +9103,7 @@ pkg:swift/github.com/mergesort/Broadcast
 pkg:swift/github.com/mergesort/Communicado
 pkg:swift/github.com/mergesort/Monarch
 pkg:swift/github.com/mergesort/Recap
+pkg:swift/github.com/meridian-atlas/atlas-swift
 pkg:swift/github.com/merkle-open/swift-skribent
 pkg:swift/github.com/mertozseven/QRCodeReader
 pkg:swift/github.com/mertozseven/QRReader
@@ -11182,6 +11211,7 @@ pkg:swift/github.com/sdggiesbrecht/sdgweb
 pkg:swift/github.com/sdggiesbrecht/workspace
 pkg:swift/github.com/sdidla/Hatch
 pkg:swift/github.com/sdidla/xcresultowners
+pkg:swift/github.com/se7enxweb/exponentialcms-client-swift
 pkg:swift/github.com/seaburg/IGIdenticon
 pkg:swift/github.com/seamlesspay/seamlesspay-ios
 pkg:swift/github.com/sean7512/RestEssentials
@@ -12188,6 +12218,7 @@ pkg:swift/github.com/t089/swift-hyperloglog
 pkg:swift/github.com/t089/swift-json-schema
 pkg:swift/github.com/t089/swift-vips
 pkg:swift/github.com/t089/velox-serve
+pkg:swift/github.com/tab-gl/aid-sdk
 pkg:swift/github.com/tabula-center/tabular-center-swift
 pkg:swift/github.com/tachyonics/smockable
 pkg:swift/github.com/tachyonics/swift-local-containers
@@ -12207,6 +12238,7 @@ pkg:swift/github.com/tadija/AEViewModel
 pkg:swift/github.com/tadija/AEXML
 pkg:swift/github.com/tagnpin/nvecta-ios-sdk
 pkg:swift/github.com/tahirmt/nimble-snapshottesting
+pkg:swift/github.com/tainlock/tainlock
 pkg:swift/github.com/taji-taji/DangerSwiftPeriphery
 pkg:swift/github.com/taji-taji/Navigator
 pkg:swift/github.com/taji-taji/SemanticVersioning
@@ -13251,6 +13283,7 @@ pkg:swift/github.com/wtw-software/ios-UTMConversion
 pkg:swift/github.com/wujoe132/ponys-ai-resources-swift
 pkg:swift/github.com/wulkano/Aperture
 pkg:swift/github.com/wultra/passphrase-meter
+pkg:swift/github.com/wumuzi918-del/PayrollCsvAudit
 pkg:swift/github.com/wuyu2015/BinaryStoreSwift
 pkg:swift/github.com/wuyu2015/DirtyJSONSwift
 pkg:swift/github.com/wuyu2015/EmojiListSwift
