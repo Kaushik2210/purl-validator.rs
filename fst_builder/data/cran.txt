@@ -3130,6 +3130,7 @@ pkg:cran/Horsekicks
 pkg:cran/HospitalNetwork
 pkg:cran/Hotelling
 pkg:cran/HotellingEllipse
+pkg:cran/Hozo
 pkg:cran/HuraultMisc
 pkg:cran/HurreconR
 pkg:cran/HyMETT
@@ -4101,6 +4102,7 @@ pkg:cran/MRTSampleSizeBinary
 pkg:cran/MRZero
 pkg:cran/MRgrowth
 pkg:cran/MRmediation
+pkg:cran/MSARM
 pkg:cran/MSBStatsData
 pkg:cran/MSCA
 pkg:cran/MSCCT
@@ -6505,6 +6507,7 @@ pkg:cran/SARP.compo
 pkg:cran/SARP.moodle
 pkg:cran/SAScii
 pkg:cran/SASdates
+pkg:cran/SAShiny
 pkg:cran/SASmarkdown
 pkg:cran/SASmixed
 pkg:cran/SATS
@@ -9519,6 +9522,7 @@ pkg:cran/bnpsd
 pkg:cran/bnstruct
 pkg:cran/bnviewer
 pkg:cran/boa
+pkg:cran/bocel
 pkg:cran/bodenmiller
 pkg:cran/bodsr
 pkg:cran/bodycomp
@@ -13938,6 +13942,7 @@ pkg:cran/funIHC
 pkg:cran/funLBM
 pkg:cran/funMoDisco
 pkg:cran/funModeling
+pkg:cran/funRecover
 pkg:cran/funStatTest
 pkg:cran/funbiogeo
 pkg:cran/funbootband
@@ -15731,6 +15736,7 @@ pkg:cran/hypergeo2
 pkg:cran/hypergraph.sizing
 pkg:cran/hyperoverlap
 pkg:cran/hypertext
+pkg:cran/hyperutils
 pkg:cran/hypervolume
 pkg:cran/hypoRF
 pkg:cran/hypothesis
@@ -16770,6 +16776,7 @@ pkg:cran/ladder
 pkg:cran/laeken
 pkg:cran/lagdynamics
 pkg:cran/lagged
+pkg:cran/lagprotest
 pkg:cran/lagsarlmtree
 pkg:cran/lakefetch
 pkg:cran/lakemorpho
@@ -21982,6 +21989,7 @@ pkg:cran/rco
 pkg:cran/rcodeagent
 pkg:cran/rcoder
 pkg:cran/rcoins
+pkg:cran/rcolapi
 pkg:cran/rcollectadhd
 pkg:cran/rcolors
 pkg:cran/rcompanion
@@ -23053,6 +23061,7 @@ pkg:cran/rtestim
 pkg:cran/rtf
 pkg:cran/rtfqc
 pkg:cran/rtgstat
+pkg:cran/rthologs
 pkg:cran/rticles
 pkg:cran/rticulate
 pkg:cran/rtiddlywiki
@@ -24830,6 +24839,7 @@ pkg:cran/srppp
 pkg:cran/srr
 pkg:cran/srsbench
 pkg:cran/srt
+pkg:cran/srtcleanerfr
 pkg:cran/srvyr
 pkg:cran/ss3sim
 pkg:cran/ssBartik
