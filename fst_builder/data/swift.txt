@@ -574,6 +574,7 @@ pkg:swift/github.com/BiAtoms/Http.swift
 pkg:swift/github.com/BiAtoms/Request.swift
 pkg:swift/github.com/BiAtoms/Socket.swift
 pkg:swift/github.com/BiAtoms/Xml.swift
+pkg:swift/github.com/BiaoBee/SQLucid
 pkg:swift/github.com/BigCactusLabs/Aski
 pkg:swift/github.com/BigTsung/SwiftUI-Motion-Library
 pkg:swift/github.com/BikeCalc/swift-measures
@@ -2151,6 +2152,7 @@ pkg:swift/github.com/MountebankSwift/MountebankSwift
 pkg:swift/github.com/Moya/Moya
 pkg:swift/github.com/Moya/ReactiveSwift
 pkg:swift/github.com/Mr-Alirezaa/BuildableMacro
+pkg:swift/github.com/Mr-ZhangBo/vezapi-catalog-voice
 pkg:swift/github.com/MrAsterisco/ComboPicker
 pkg:swift/github.com/MrAsterisco/ConcaveProgressView
 pkg:swift/github.com/MrAsterisco/LimitedOrderedSet
@@ -3535,6 +3537,7 @@ pkg:swift/github.com/William-Weng/WWImageFormat
 pkg:swift/github.com/William-Weng/WWImageView
 pkg:swift/github.com/William-Weng/WWIntelligentAgent
 pkg:swift/github.com/William-Weng/WWInterfaceOrientationCoordinator
+pkg:swift/github.com/William-Weng/WWJSONStore
 pkg:swift/github.com/William-Weng/WWJWTAuthenticationToken
 pkg:swift/github.com/William-Weng/WWJavaScriptContext
 pkg:swift/github.com/William-Weng/WWJavaScriptContext_CSV
@@ -4065,6 +4068,7 @@ pkg:swift/github.com/allevato/icu-swift
 pkg:swift/github.com/alloy-ch/rcplus-alloy-ios-sdk-spm
 pkg:swift/github.com/alloyapple/goose
 pkg:swift/github.com/alobaili/camera-picker
+pkg:swift/github.com/aloistr/swisseph3-swift
 pkg:swift/github.com/alpozcan/yazman
 pkg:swift/github.com/alschmut/SwiftBuildableMacro
 pkg:swift/github.com/alta/swift-opus
@@ -5834,6 +5838,7 @@ pkg:swift/github.com/dodobrands/DBThreadSafe-ios
 pkg:swift/github.com/dodobrands/DBXCResultParser-Sonar
 pkg:swift/github.com/dodobrands/Peekie
 pkg:swift/github.com/dodobrands/scout
+pkg:swift/github.com/dogo/Simphony
 pkg:swift/github.com/dogo/SketchKit
 pkg:swift/github.com/dokun1/openwhisk-swift-sdk
 pkg:swift/github.com/dokun1/vaux
@@ -6645,6 +6650,7 @@ pkg:swift/github.com/getfeedi/feedi-ios-sdk
 pkg:swift/github.com/getinstall-co/install-ios
 pkg:swift/github.com/getradius/SLAY
 pkg:swift/github.com/getradius/SwiftLuau
+pkg:swift/github.com/getseatify/seatify-swift
 pkg:swift/github.com/getsentry/KSCrash
 pkg:swift/github.com/getsentry/Reaper-iOS
 pkg:swift/github.com/getsentry/SnapshotPreviews
@@ -9965,6 +9971,7 @@ pkg:swift/github.com/omarsinan/SwiftViz
 pkg:swift/github.com/omeasraf/SFIcons
 pkg:swift/github.com/omeasraf/SwiftWidgets
 pkg:swift/github.com/omerfarukozturk/UIView-Shimmer
+pkg:swift/github.com/omerinero/AleaKeys
 pkg:swift/github.com/omgitsalexl/StrapiSwiftCross
 pkg:swift/github.com/omichde/AttributedText
 pkg:swift/github.com/omise/omise-ios
@@ -11689,6 +11696,7 @@ pkg:swift/github.com/sroebert/mqtt-nio
 pkg:swift/github.com/ssaichixbg/SwiftLTC
 pkg:swift/github.com/ssamadgh/ModelAssistant
 pkg:swift/github.com/ssmg-sg/pocketbase
+pkg:swift/github.com/ssojet/ssojet-swift
 pkg:swift/github.com/sstadelman/observable-array
 pkg:swift/github.com/stablekernel/DataViewable
 pkg:swift/github.com/staciax/lily
@@ -11840,6 +11848,7 @@ pkg:swift/github.com/superuser404notfound/LibDovi
 pkg:swift/github.com/superuser404notfound/LibTrueHD
 pkg:swift/github.com/suransea/dbus-swift
 pkg:swift/github.com/suransea/mpris-swift
+pkg:swift/github.com/surpaimb/deepseek-harness-ios
 pkg:swift/github.com/surpher/PactSwift
 pkg:swift/github.com/surpher/PactSwiftServer
 pkg:swift/github.com/surrealdb/surrealdb.swift
@@ -12650,6 +12659,7 @@ pkg:swift/github.com/tresor4k/fr-bareme-km-swift
 pkg:swift/github.com/tresor4k/marronniers-swift
 pkg:swift/github.com/tresor4k/takeoffmetric-swift
 pkg:swift/github.com/tresor4k/wh347-swift
+pkg:swift/github.com/trev-zip/protovalidate-swift
 pkg:swift/github.com/tribalworldwidelondon/CassowarySwift
 pkg:swift/github.com/tribalworldwidelondon/PDFAuthor
 pkg:swift/github.com/tridiak/SpellSPM
