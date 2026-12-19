@@ -606,7 +606,7 @@ dependencies = [
 
 [[package]]
 name = "purl_validator"
-version = "1.16.227"
+version = "1.16.228"
 dependencies = [
  "fst",
  "once_cell",
